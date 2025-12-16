@@ -1,0 +1,158 @@
+/* ----------------------------------------- */
+/*                 GLOBAL RESET              */
+/* ----------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  /* Updated font for clean modern look */
+}
+
+/* ----------------------------------------- */
+/*               HEADER STYLES                */
+/* ----------------------------------------- */
+.header {
+  width: 100%;
+  background-color: #FFF6E6;
+  /* cream */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: background 0.3s ease, transform 0.3s ease;
+  padding: 18px 0;
+}
+
+/* ----------------------------------------- */
+/*              HEADER CONTAINER              */
+/* ----------------------------------------- */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ----------------------------------------- */
+/*                  LOGO                      */
+/* ----------------------------------------- */
+.logo {
+  font-size: 32px;
+  /* bigger logo text */
+  font-weight: 800;
+  color: #6B4F3B;
+  /* coffee brown */
+  letter-spacing: 1.2px;
+  cursor: pointer;
+  font-family: "Playfair Display", serif;
+  /* elegant serif for logo */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo:hover {
+  color: #8B5E3C;
+  transform: translateY(-2px) scale(1.05);
+}
+
+/* ----------------------------------------- */
+/*                NAVIGATION MENU             */
+/* ----------------------------------------- */
+.nav {
+  display: flex;
+  gap: 30px;
+  /* slightly more spacing */
+  align-items: center;
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 18px;
+  /* bigger navigation text */
+  font-weight: 600;
+  color: #3B3B3B;
+  padding: 8px 12px;
+  /* slightly larger padding */
+  border-radius: 6px;
+  font-family: "Montserrat", sans-serif;
+  /* modern clean font for links */
+  transition: color 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+
+.nav a:hover {
+  color: #6B4F3B;
+  transform: translateY(-2px);
+  background-color: rgba(107, 79, 59, 0.05);
+}
+
+/* ACTIVE LINK */
+.active {
+  color: #6B4F3B;
+  font-weight: 700;
+}
+
+.active::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: #6B4F3B;
+  border-radius: 2px;
+  margin-top: 4px;
+  transition: all 0.3s ease;
+}
+
+/* ----------------------------------------- */
+/*               RESERVE BUTTON               */
+/* ----------------------------------------- */
+.reserve-btn {
+  background-color: #6B4F3B;
+  color: #FFF !important;
+  padding: 10px 22px;
+  /* slightly bigger button */
+  border-radius: 24px;
+  font-size: 16px;
+  /* bigger text */
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(107, 79, 59, 0.2);
+}
+
+.reserve-btn:hover {
+  background-color: #5a3f2e;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(107, 79, 59, 0.3);
+}
+
+/* ----------------------------------------- */
+/*                 RESPONSIVE                 */
+/* ----------------------------------------- */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .nav a {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    /* keep bigger font on mobile */
+  }
+
+  .reserve-btn {
+    margin-top: 12px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,54 @@
+<div class="home">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+
+      <!-- Text Content -->
+      <div class="hero-text">
+        <span class="hero-tagline">Fresh • Warm • Handcrafted</span>
+
+        <h1 class="hero-title">
+          Welcome to Bean & Bloom ☕
+        </h1>
+
+        <p class="hero-subtitle">
+          A place where rich aromas meet calm moments.
+          From carefully selected beans to perfectly brewed cups,
+          we create experiences worth slowing down for.
+        </p>
+
+        <!-- ACTION BUTTONS -->
+        <div class="hero-actions">
+          <button class="btn primary" (click)="goToMenu()">Explore Menu</button>
+          <a class="btn primary" routerLink="home-hero">Our Café</a>
+          <a class="btn secondary" routerLink="highlights">Café Highlights</a>
+        </div>
+
+        <!-- STATS -->
+        <div class="hero-stats">
+          <div class="stat">
+            <h3>50+</h3>
+            <p>Signature Brews</p>
+          </div>
+          <div class="stat">
+            <h3>10k+</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat">
+            <h3>5★</h3>
+            <p>Rated Experience</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="hero-image">
+        <img [src]="homeImages.hero" alt="Bean & Bloom Cafe">
+      </div>
+
+    </div>
+  </section>
+
+  <router-outlet></router-outlet>
+</div>

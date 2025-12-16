@@ -1,0 +1,28 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.app-header {
+  flex-shrink: 0;
+}
+
+.app-content {
+  flex: 1;
+  display: block;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.app-footer {
+  flex-shrink: 0;
+}

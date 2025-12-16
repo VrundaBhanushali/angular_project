@@ -1,0 +1,53 @@
+<div class="reservation">
+
+  <!-- Hero Section -->
+  <section class="reservation-hero">
+    <div class="hero-content">
+      <h1>Reserve a Table</h1>
+      <p>Save your spot and enjoy cozy coffee moments ☕</p>
+    </div>
+
+   
+  </section>
+
+  <!-- Reservation Form -->
+  <section class="reservation-section">
+    <div class="reservation-card">
+      <h2>Book Your Table</h2>
+
+      <!-- Data Binding Display -->
+      <marquee>
+        <p style="margin:0; font-size:18px; color:#6b4f3b;">
+          {{ name }}
+        </p>
+      </marquee>
+
+      <form>
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="form-row">
+          <input type="tel" placeholder="Phone Number" required>
+          <input type="number" placeholder="Number of Guests" min="1" required>
+        </div>
+
+        <div class="form-row">
+          <input type="date" required>
+          <input type="time" required>
+        </div>
+
+        <textarea rows="4" placeholder="Special Requests (optional)"></textarea>
+
+        <button type="submit">Confirm Reservation</button>
+      </form>
+
+    </div>
+    <div class="hero-image">
+      <img [src]="reservationImage" alt="Coffee Reservation">
+    </div>
+
+  </section>
+
+</div>

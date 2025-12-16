@@ -1,0 +1,123 @@
+/* ------------------ General ------------------ */
+.gallery {
+  font-family: 'Playfair Display', serif;
+  background-color: #fffaf5;
+  /* soft cream */
+  color: #3b3b3b;
+}
+
+/* ------------------ Hero Section ------------------ */
+.gallery-hero {
+  text-align: center;
+  padding: 90px 20px 60px;
+  background-color: #f3e6dc;
+  /* coffee cream */
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  position: relative;
+}
+
+.gallery-hero h1 {
+  font-size: 3rem;
+  color: #6B4F3B;
+  /* main coffee brown */
+  margin-bottom: 15px;
+}
+
+.gallery-hero p {
+  font-size: 1.2rem;
+  color: #8B6B55;
+}
+
+/* cute coffee icon */
+.gallery-hero::after {
+  content: "☕";
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  font-size: 3rem;
+  opacity: 0.15;
+}
+
+/* ------------------ Gallery Grid Section ------------------ */
+.gallery-grid-section {
+  padding: 60px 20px;
+}
+
+.gallery-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* ------------------ Gallery Item ------------------ */
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  /* cuter corners */
+  background-color: #f5ece1;
+  box-shadow: 0 8px 20px rgba(107, 79, 59, 0.18);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.gallery-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(107, 79, 59, 0.25);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* soft zoom on hover */
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* ------------------ Overlay ------------------ */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+      rgba(107, 79, 59, 0.75),
+      rgba(107, 79, 59, 0.25));
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* show overlay on hover */
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 1024px) {
+  .gallery-item img {
+    height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+}

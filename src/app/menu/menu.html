@@ -1,0 +1,108 @@
+<div class="menu">
+
+  <!-- Hero Section -->
+  <section class="menu-hero">
+    <div class="menu-hero-content">
+      <h1>Our Menu</h1>
+      <p>Delicious coffees, pastries, and more crafted just for you ☕🍰</p>
+    </div>
+  </section>
+
+  <!-- Coffee -->
+  <section class="menu-categories">
+    <h2>Coffee</h2>
+    <div class="menu-grid">
+
+      <div class="menu-item">
+        <img [src]="menuImages.espresso" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>Rich and bold single shot espresso.</p>
+        <span class="price">₹250</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.cappuccino" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>Classic cappuccino with frothy milk.</p>
+        <span class="price">₹375</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.latte" alt="Latte">
+        <h3>Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <span class="price">₹395</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pastries & Snacks -->
+  <section class="menu-categories">
+    <h2>Pastries & Snacks</h2>
+    <div class="menu-grid">
+
+      <div class="menu-item">
+        <img [src]="menuImages.chocoCroissant" alt="Chocolate Croissant">
+        <h3>Chocolate Croissant</h3>
+        <p>Flaky pastry filled with rich chocolate.</p>
+        <span class="price">₹290</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.muffin" alt="Muffin">
+        <h3>Muffin</h3>
+        <p>Freshly baked blueberry or chocolate muffin.</p>
+        <span class="price">₹250</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.bananaBread" alt="Banana Bread">
+        <h3>Banana Bread</h3>
+        <p>Moist homemade banana bread slice.</p>
+        <span class="price">₹270</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Special Drinks -->
+  <section class="menu-categories">
+    <h2>Special Drinks</h2>
+    <div class="menu-grid">
+
+      <div class="menu-item">
+        <img [src]="menuImages.matchaLatte" alt="Matcha Latte">
+        <h3>Matcha Latte</h3>
+        <p>Vibrant green tea latte with steamed milk.</p>
+        <span class="price">₹420</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.hotChocolate" alt="Hot Chocolate">
+        <h3>Hot Chocolate</h3>
+        <p>Rich and creamy chocolate delight.</p>
+        <span class="price">₹355</span>
+      </div>
+
+      <div class="menu-item">
+        <img [src]="menuImages.chaiLatte" alt="Chai Latte">
+        <h3>Chai Latte</h3>
+        <p>Spiced tea latte with aromatic flavors.</p>
+        <span class="price">₹395</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Menu Button -->
+  <div class="menu-button-container">
+    <button (click)="viewMenu()" class="menu-btn">
+      View Full Menu
+    </button>
+  </div>
+
+</div>
+
+<!-- Child routes render here -->
+<router-outlet></router-outlet>

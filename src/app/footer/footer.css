@@ -1,0 +1,116 @@
+/* ----------------------------------------- */
+/*              FOOTER STYLES                 */
+/* ----------------------------------------- */
+.footer {
+  background: linear-gradient(180deg, #FFF6E6 0%, #FAEEDB 100%);
+  color: #3B3B3B;
+  padding: 60px 20px 25px;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Footer container */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1fr;
+  gap: 50px;
+}
+
+/* Logo & description */
+.footer-about .footer-logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: #6B4F3B;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.footer-description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #4A4A4A;
+}
+
+/* Section headings */
+.footer-links h4,
+.footer-contact h4,
+.footer-social h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #6B4F3B;
+  position: relative;
+}
+
+.footer-links h4::after,
+.footer-contact h4::after,
+.footer-social h4::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: #6B4F3B;
+  margin-top: 6px;
+}
+
+/* Footer links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #3B3B3B;
+  font-size: 15px;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #6B4F3B;
+  padding-left: 5px;
+}
+
+/* Contact section */
+.footer-contact p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #4A4A4A;
+}
+
+/* Social icons */
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background-color: rgba(107, 79, 59, 0.08);
+  color: #6B4F3B;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #6B4F3B;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  border-top: 1px solid rgba(107, 79, 59, 0.25);
+  padding-top: 18px;
+  font-size: 14px;
+  color: #6B4F3B;
+}

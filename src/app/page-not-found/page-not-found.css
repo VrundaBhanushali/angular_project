@@ -1,0 +1,140 @@
+/* ===== Page Wrapper ===== */
+.not-found {
+  min-height: 100vh;
+  background-color: #fffaf5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+/* ===== Card ===== */
+.not-found-card {
+  background-color: #f5ece1;
+  border-radius: 28px;
+  padding: 50px 40px;
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 15px 35px rgba(107, 79, 59, 0.18);
+}
+
+/* ===== Coffee Animation ===== */
+.coffee {
+  position: relative;
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+/* Steam */
+.steam {
+  position: absolute;
+  font-size: 1.2rem;
+  color: #6B4F3B;
+  opacity: 0;
+  animation: steam 3s infinite ease-in-out;
+}
+
+.steam-1 {
+  left: -12px;
+  animation-delay: 0s;
+}
+
+.steam-2 {
+  left: 5px;
+  animation-delay: 0.8s;
+}
+
+.steam-3 {
+  left: 22px;
+  animation-delay: 1.6s;
+}
+
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+}
+
+/* ===== Text ===== */
+.not-found-card h1 {
+  font-size: 4rem;
+  color: #6B4F3B;
+  margin-bottom: 5px;
+}
+
+.not-found-card h2 {
+  font-size: 1.6rem;
+  color: #5a3e2b;
+  margin-bottom: 15px;
+}
+
+.not-found-card p {
+  font-size: 0.95rem;
+  color: #6f4e37;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* ===== Buttons ===== */
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.back-btn,
+.home-btn {
+  padding: 12px 26px;
+  border-radius: 22px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Back Button */
+.back-btn {
+  background-color: transparent;
+  border: 1.5px solid #6B4F3B;
+  color: #6B4F3B;
+}
+
+.back-btn:hover {
+  background-color: #6B4F3B;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Home Button */
+.home-btn {
+  background-color: #6B4F3B;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+}
+
+.home-btn:hover {
+  background-color: #5a3e2b;
+  transform: translateY(-2px);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .not-found-card {
+    padding: 40px 25px;
+  }
+
+  .not-found-card h1 {
+    font-size: 3.2rem;
+  }
+}

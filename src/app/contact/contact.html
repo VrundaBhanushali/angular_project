@@ -1,0 +1,47 @@
+<div class="contact">
+
+  <!-- Hero -->
+  <section class="contact-hero">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you ☕</p>
+  </section>
+
+  <!-- Contact Form (Top) -->
+  <section class="contact-form-section">
+    <div class="contact-form-card">
+      <h2>Send us a message</h2>
+      <marquee><p>{{name}}</p></marquee>
+
+      <form>
+        <input type="text" placeholder="Your Name" [(ngModel)]="username" [ngModelOptions]="{standalone: true}">
+        <input type="email" placeholder="Your Email" [(ngModel)]="email" [ngModelOptions]="{standalone: true}">
+        <textarea rows="5" placeholder="Your Address" [(ngModel)]="address" [ngModelOptions]="{standalone: true}"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Info Cards (Bottom) -->
+  <section class="contact-info-cards">
+    
+      <div class="info-card">
+        <h3>📍 Address</h3>
+        <p>{{address}}</p>
+      </div>
+
+      <div class="info-card">
+        <h3> Name </h3>
+        <p>{{username}}</p>
+      </div>
+
+      <div class="info-card">
+        <h3>📧 Email</h3>
+        <p> {{ email }} </p>
+      </div>
+    
+  </section>
+ <p style="text-align: center; color: #6B4F3B; font-weight: bold;">
+  {{ Name() }}
+</p>
+
+</div>

@@ -1,0 +1,123 @@
+/* ------------------ General ------------------ */
+.menu {
+  font-family: 'Playfair Display', serif;
+  background-color: #fffaf5;
+  color: #3b3b3b;
+}
+
+/* ------------------ Hero Section ------------------ */
+.menu-hero {
+  text-align: center;
+  padding: 90px 20px 60px;
+  background-color: #f3e6dc;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  position: relative;
+}
+
+.menu-hero h1 {
+  font-size: 3rem;
+  color: #6B4F3B;
+  margin-bottom: 12px;
+}
+
+.menu-hero p {
+  font-size: 1.2rem;
+  color: #8B6B55;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ------------------ Menu Categories ------------------ */
+.menu-categories {
+  padding: 50px 20px;
+}
+
+.menu-categories h2 {
+  font-size: 2rem;
+  color: #6B4F3B;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* ------------------ Menu Grid ------------------ */
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.menu-item {
+  background-color: #f5ece1;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(107, 79, 59, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(107, 79, 59, 0.25);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.menu-item h3 {
+  color: #6B4F3B;
+  margin-bottom: 8px;
+}
+
+.menu-item p {
+  color: #5a3e2b;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.menu-item .price {
+  font-weight: bold;
+  color: #8B6B55;
+}
+
+/* ------------------ Menu Button ------------------ */
+.menu-button-container {
+  text-align: center;
+  margin: 40px 0 80px;
+}
+
+.menu-btn {
+  padding: 14px 35px;
+  background-color: #6B4F3B;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(107, 79, 59, 0.3);
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 768px) {
+  .menu-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-item {
+    width: 80%;
+  }
+}
